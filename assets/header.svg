@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="강승규, RAG · LLM Backend · Evaluation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#3730a3"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/><rect width="1200" height="240" rx="16" fill="url(#grid)"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+    <text x="72" y="116" font-size="58" font-weight="700" fill="#fff">강승규</text>
+    <text x="74" y="164" font-size="25" fill="#c7d2fe">RAG · LLM Backend · Evaluation</text>
+  </g>
+  <g fill="none" stroke="#a5b4fc" stroke-width="2.5">
+    <path d="M800 120H860M940 120H1000"/>
+    <rect x="720" y="88" width="80" height="64" rx="10"/><rect x="860" y="88" width="80" height="64" rx="10"/><rect x="1000" y="88" width="80" height="64" rx="10" fill="#fbbf24" stroke="#fbbf24"/>
+    <path d="M744 108h32M744 120h32M744 132h20"/><circle cx="897" cy="117" r="13"/><path d="M907 127l10 10"/><path d="M1024 121l11 11 21-24" stroke="#1e1b4b" stroke-width="5"/>
+  </g>
+</svg>
