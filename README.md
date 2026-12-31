@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="강승규 | RAG · LLM Backend · Evaluation" />
+<img width="100%" src="./assets/header.svg" alt="강승규 | AI Engineer · RAG · LLM Backend" />
 
 <a href="https://github.com/seunggyukang/KANT-AI-LLM"><img src="https://img.shields.io/badge/TIL-KANT--AI--LLM-3730A3?style=for-the-badge&logo=github&logoColor=white" alt="TIL 저장소" /></a>
 <a href="https://github.com/seunggyukang/LLM-project"><img src="https://img.shields.io/badge/Projects-LLM--project-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 저장소" /></a>
@@ -9,10 +9,11 @@
 
 ## 👋 소개
 
-문서를 정확히 읽고, 근거와 함께 답하고, 틀렸을 때 원인을 찾을 수 있는 LLM 서비스를 만드는 데 관심이 있습니다.
+LLM으로 실제로 쓸 수 있는 서비스를 만드는 **AI 엔지니어**를 목표로 하고 있습니다.
+문서 처리와 검색부터 백엔드, 평가까지 RAG 서비스의 전체 흐름을 다룹니다.
 
-- **해 본 일**: PDF 파싱과 청킹, 벡터 색인, FastAPI 백엔드, 요청 추적, 로컬·클라우드 모델 비교
-- **배우는 중**: KANT AI 부트캠프(2026.08 ~ 2027.05), 요즘은 AI 에이전트와 클라우드 배포
+- **관심 분야**: RAG · LLM 백엔드 · 모델 평가
+- **배우는 중**: AI 에이전트 · 클라우드 배포 (KANT AI 부트캠프, 2026.08 ~ 2027.05)
 
 ---
 
