@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="강승규 | AI Engineer · RAG · LLM Backend" />
+<img width="100%" src="./assets/header.svg" alt="강승규 | AI Engineer" />
 
-<a href="https://github.com/seunggyukang/KANT-AI-LLM"><img src="https://img.shields.io/badge/TIL-KANT--AI--LLM-3730A3?style=for-the-badge&logo=github&logoColor=white" alt="TIL 저장소" /></a>
-<a href="https://github.com/seunggyukang/LLM-project"><img src="https://img.shields.io/badge/Projects-LLM--project-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 저장소" /></a>
+<a href="https://github.com/kang-seunggyu/KANT-AI-LLM"><img src="https://img.shields.io/badge/TIL-KANT--AI--LLM-3730A3?style=for-the-badge&logo=github&logoColor=white" alt="TIL 저장소" /></a>
+<a href="https://github.com/kang-seunggyu/LLM-project"><img src="https://img.shields.io/badge/Projects-LLM--project-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 저장소" /></a>
 
 </div>
 
 ## 👋 소개
 
-LLM으로 실제로 쓸 수 있는 서비스를 만드는 **AI 엔지니어**를 목표로 하고 있습니다.
-문서 처리와 검색부터 백엔드, 평가까지 RAG 서비스의 전체 흐름을 다룹니다.
+문제를 정의하고, 데이터를 다루고, 모델을 서비스로 연결하는 **AI 엔지니어**를 목표로 하고 있습니다.
+만드는 데서 끝내지 않고, 제대로 동작하는지 숫자로 확인하고 고쳐 나갑니다.
 
 ---
 
@@ -18,16 +18,16 @@ LLM으로 실제로 쓸 수 있는 서비스를 만드는 **AI 엔지니어**를
 
 | 프로젝트 | 담당 | 한 일 |
 | :--- | :--- | :--- |
-| ⚖️ [**법률 문서 QA**](https://github.com/kant-proj4-team5/korag-law-finetune)<br/>5인 팀 | 백엔드 서비스 | 모듈 5개의 공통 계약과 조립 구조 작성 · Langfuse 요청 추적 · `localhost` 연결 지연을 찾아 Qdrant 요청을 약 2초에서 0.02초 안팎으로 단축 · [PR 27개](https://github.com/kant-proj4-team5/korag-law-finetune/pulls?q=is%3Apr+author%3Aseunggyukang+is%3Amerged) |
-| 🚢 [**해운 문서 RAG**](https://github.com/kant-proj3-team3/shipping_rag)<br/>팀 | PDF 파싱 · 청킹 · 색인 | PDF 50개(3,750쪽)를 청크 15,053개로 색인 · 임베딩 모델 비교 · 줄바꿈으로 깨진 표 안의 이메일 726칸을 찾아 수정 · [PR 4개](https://github.com/kant-proj3-team3/shipping_rag/pulls?q=is%3Apr+author%3Aseunggyukang+is%3Amerged) |
-| 💞 [**러브코드**](https://github.com/seunggyukang/KANT-AI-LLM/tree/main/11_project2-lovecode)<br/>팀 | 해설 모델 비교 | 로컬 6개와 클라우드 1개를 같은 조건으로 비교 · 자동 채점이 놓친 위반과 잘못 잡은 위반을 직접 읽어 구분 |
-| 📰 [**뉴스 요약 QA**](https://github.com/seunggyukang/LLM-project)<br/>개인 | 전체 | 8GB VRAM에서 로컬 모델 2종을 질문 10개로 2번씩 비교 · 같은 입력에 같은 결론을 낸 비율(100% 대 70%)과 라이선스를 근거로 모델 선정 |
+| ⚖️ [**법률 문서 QA**](https://github.com/kant-proj4-team5/korag-law-finetune)<br/>5인 팀 | 백엔드 서비스 | 모듈 5개의 공통 계약과 조립 구조 작성 · Langfuse 요청 추적 · `localhost` 연결 지연을 찾아 Qdrant 요청을 약 2초에서 0.02초 안팎으로 단축 · [PR 27개](https://github.com/kant-proj4-team5/korag-law-finetune/pulls?q=is%3Apr+author%3Akang-seunggyu+is%3Amerged) |
+| 🚢 [**해운 문서 RAG**](https://github.com/kant-proj3-team3/shipping_rag)<br/>팀 | PDF 파싱 · 청킹 · 색인 | PDF 50개(3,750쪽)를 청크 15,053개로 색인 · 임베딩 모델 비교 · 줄바꿈으로 깨진 표 안의 이메일 726칸을 찾아 수정 · [PR 4개](https://github.com/kant-proj3-team3/shipping_rag/pulls?q=is%3Apr+author%3Akang-seunggyu+is%3Amerged) |
+| 💞 [**러브코드**](https://github.com/kang-seunggyu/KANT-AI-LLM/tree/main/11_project2-lovecode)<br/>팀 | 해설 모델 비교 | 로컬 6개와 클라우드 1개를 같은 조건으로 비교 · 자동 채점이 놓친 위반과 잘못 잡은 위반을 직접 읽어 구분 |
+| 📰 [**뉴스 요약 QA**](https://github.com/kang-seunggyu/LLM-project)<br/>개인 | 전체 | 8GB VRAM에서 로컬 모델 2종을 질문 10개로 2번씩 비교 · 같은 입력에 같은 결론을 낸 비율(100% 대 70%)과 라이선스를 근거로 모델 선정 |
 
 ---
 
 ## 📚 학습 기록
 
-[**KANT-AI-LLM**](https://github.com/seunggyukang/KANT-AI-LLM)에 배운 내용과 막혔던 부분을 TIL로 정리합니다.
+[**KANT-AI-LLM**](https://github.com/kang-seunggyu/KANT-AI-LLM)에 배운 내용과 막혔던 부분을 TIL로 정리합니다.
 
 `Python` → `기초수학` → `머신러닝` → `딥러닝` → `LangChain` → `RAG` → `LLMOps` → `파인튜닝` → `AI 에이전트` → `클라우드`
 
